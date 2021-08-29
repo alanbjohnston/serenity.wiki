@@ -20,7 +20,11 @@ To receive Serenity telemetry, you will need:
 
 The simplest antenna/SDR combination is an RTL-SDR USB radio dongle and rabbit ears.  For example this combination which unfortunately isn't available right now: https://www.amazon.com/gp/product/B011HVUEME
 
-The easiest setup is to use a Raspberry Pi (3, 3B, 3B+, 4B all work fine) running Raspberry Pi OS.  You could start with a plain Raspberry Pi and install software such as:
+The easiest setup is to use a Raspberry Pi (3, 3B, 3B+, 4B all work fine) running Raspberry Pi OS.  
+
+![ARISS Radio Pi](http://countingfromzero.net/amsat/stack/pi_ground_station.jpg)
+
+You could start with a plain Raspberry Pi and install software such as:
 
 - RTL-SDR drivers 
 - SDR software such as CubicSDR or Gqrx
