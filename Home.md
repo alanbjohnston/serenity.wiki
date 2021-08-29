@@ -40,23 +40,13 @@ For example, the packet.sh script allows you to select a variety of packet sourc
 6. Serenity CubeSat 4800 bps (437.1 MHz)
 7. Test Serenity CubeSat decoding with WAV file
 
+Testing your setup with local terrestrial APRS is very good way to make sure things are working.  Unless you are in a very remote area, you should pick up APRS signals and you should see them decoded on your screen.
+
+Testing the decoder using the recorded WAV file is also good, so you can hear the signal and see what the packets look like.  Note that these are simulated Serenity packets based on my best guesses and may not be identical to the real CubeSat signal.
+
 You simply run the script and then type the number for your selection.
 
 Getting the script is easy.  You can do it with just these simple steps. Open a terminal window (a black window) and type:
-
-cd
-
-`wget https://raw.githubusercontent.com/alanbjohnston/serenity/main/packet.sh`
-
-`chmod +x packet.sh`
-
-Now you can run it, and it will automatically download the rest of the files when you run it the first time:
-
-`./packet.sh`
-
-The other way is just to use git to download it. This has the advantage that you will get the complete set of files, including test WAV and IQ files.  Also, you can update the script to the latest version at any time by doing a git pull. Here are the steps:
-
-`sudo apt-get update && sudo apt-get dist-upgrade -y`
 
 `sudo apt-get install -y git`
 
@@ -64,11 +54,29 @@ The other way is just to use git to download it. This has the advantage that you
 
 `cd serenity`
 
-You are now ready to run the script. Just type:
+You are now ready to run the scripts. The packet.sh script fully automates the decoding.  You will hear the decoded signals on the speaker (there is no squelch, so it is a bit noisy). Just type:
 
 `./packet.sh`
 
-And then select your number.
+And then select your number, in this case you'd select 6 to decode Serenity.
+
+There is another script that uses CubicSDR as the SDR.  You will not hear the decoded audio, but you will see the signal in the waterfall and can adjust the frequency for Doppler shift and change the gain and other settings.  To run that script:
+
+`./cubicsdr-packet.sh`
+
+You will be given these instructions when you run the script:
+
+`CubicSDR will load in about 10 sceonds.`
+
+`When CubicSDR opens, select Generic RTL2832 device then click Start to begin.`
+
+`Then select File/Session/Open Session then load cubicsdr-serenity-direwolf.xml then Open.`
+
+`Note that you won't get packets unless the Serenity CubeSat is passing over and is beaconing.`
+
+After CubicSDR loads, you will need to follow those steps to load the serenity session configuration file which will configure CubicSDR.  Unfortunately, there is no way to automatically load this when you run CubicSDR.
+
+
 
 
 
