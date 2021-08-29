@@ -60,6 +60,8 @@ You are now ready to run the scripts. The packet.sh script fully automates the d
 
 And then select your number, in this case you'd select 6 to decode Serenity.
 
+To quit, either hold down the Control key and press `C` or just close the window.
+
 There is another script that uses CubicSDR as the SDR.  You will not hear the decoded audio, but you will see the signal in the waterfall and can adjust the frequency for Doppler shift and change the gain and other settings.  To run that script:
 
 `./cubicsdr-packet.sh`
