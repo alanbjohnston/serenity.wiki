@@ -98,7 +98,7 @@ You will then need to go back to the terminal window and hit Return.  Direwolf w
 
 You can test this by selecting the APRS option and then arrange your screen so you can see both windows:
 
-![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-direwolf-aprs.png)
+![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-direwolf-aprs2.png)
 
 
 
