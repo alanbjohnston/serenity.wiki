@@ -80,7 +80,7 @@ There is another script that uses CubicSDR as the SDR.  You will not hear the de
 
 `./cubicsdr-packet.sh`
 
-You will be given these instructions when you run the script:
+You will need to follow these steps to load the serenity session configuration file which will configure CubicSDR.  Unfortunately, there is no way to automatically load this when you run CubicSDR.
 
 `CubicSDR will load in about 10 sceonds.`
 
@@ -92,11 +92,13 @@ You will be given these instructions when you run the script:
 
 ![CubicSDR Open Session](http://countingfromzero.net/amsat/serenity/cubicsdr-session.png)
 
-After CubicSDR loads, you will need to follow those steps to load the serenity session configuration file which will configure CubicSDR.  Unfortunately, there is no way to automatically load this when you run CubicSDR.
+You will then need to go back to the terminal window and hit Return.  Direwolf will then run and display the decoded packets.
+
+![CubicSDR start Direwolf](http://countingfromzero.net/amsat/serenity/cubicsdr-direwolf.png)
 
 You can test this by selecting the APRS option and then arrange your screen so you can see both windows:
 
-![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-aprs.png)
+![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-direwolf-aprs.png)
 
 
 
