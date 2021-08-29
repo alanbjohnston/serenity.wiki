@@ -26,7 +26,15 @@ The easiest setup is to use a Raspberry Pi (3, 3B, 3B+, 4B all work fine) runnin
 - SDR software such as CubicSDR or Gqrx
 - Packet decoding software such as Direwolf
 
-It is much easier to start with a pre-built image such as the ARISS Radio Pi (https://github.com/alanbjohnston/CubeSatSim/wiki/Radio-Pi) or the RadioPi.club (https://radiopi.club) image.  If not, there are plenty of guides on how to install RTL-SDR, CubicSDR, Gqrx, and Direwolf on a Raspberry Pi that you can Google.
+It is much easier to start with a pre-built image such as the ARISS Radio Pi (https://github.com/alanbjohnston/CubeSatSim/wiki/Radio-Pi) 
+
+![ARISS Radio Pi](http://countingfromzero.net/amsat/serenity/ariss-radio-pi.png)
+
+or the RadioPi.club (https://radiopi.club) image.  
+
+![RadioPi.Club](http://countingfromzero.net/amsat/serenity/radio-pi-club.png)
+
+If not, there are plenty of guides on how to install RTL-SDR, CubicSDR, Gqrx, and Direwolf on a Raspberry Pi that you can Google.
 
 Once you have these applications installed, or if you start with a radio Pi image, the scripts in this repository will configure and connect them together to do the decoding.
 
@@ -60,6 +68,8 @@ You are now ready to run the scripts. The packet.sh script fully automates the d
 
 And then select your number, in this case you'd select 6 to decode Serenity.
 
+![Direwolf decoding Serenity](http://countingfromzero.net/amsat/serenity/direwolf.png)
+
 To quit, either hold down the Control key and press `C` or just close the window.
 
 There is another script that uses CubicSDR as the SDR.  You will not hear the decoded audio, but you will see the signal in the waterfall and can adjust the frequency for Doppler shift and change the gain and other settings.  To run that script:
@@ -72,11 +82,17 @@ You will be given these instructions when you run the script:
 
 `When CubicSDR opens, select Generic RTL2832 device then click Start to begin.`
 
+![CubicSDR select RTL-SDR](http://countingfromzero.net/amsat/serenity/cubicsdr-rtlsdr.png)
+
 `Then select File/Session/Open Session then load cubicsdr-serenity-direwolf.xml then Open.`
 
-`Note that you won't get packets unless the Serenity CubeSat is passing over and is beaconing.`
+![CubicSDR Open Session](http://countingfromzero.net/amsat/serenity/cubicsdr-session.png)
 
 After CubicSDR loads, you will need to follow those steps to load the serenity session configuration file which will configure CubicSDR.  Unfortunately, there is no way to automatically load this when you run CubicSDR.
+
+You can test this by selecting the APRS option and then arrange your screen so you can see both windows:
+
+![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-aprs.png)
 
 
 
